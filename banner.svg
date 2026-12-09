@@ -1,0 +1,62 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0B1938"/>
+      <stop offset="100%" stop-color="#0F2A5F"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#BFDBFE"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="1200" height="220" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .wave1 { animation: drift 9s ease-in-out infinite alternate; }
+    .wave2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    .fade { animation: fadeIn 1.2s ease-out forwards; }
+    @keyframes drift {
+      from { transform: translateX(-30px); }
+      to { transform: translateX(30px); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <rect width="1200" height="220" fill="url(#glow1)"/>
+
+    <!-- Ondas animadas suaves -->
+    <path class="wave1" d="M-60 175 C 180 130, 420 215, 660 170 C 900 125, 1080 200, 1280 160 L 1280 240 L -60 240 Z" fill="url(#waveGrad)"/>
+    <path class="wave2" d="M-60 190 C 220 155, 480 220, 740 185 C 960 155, 1100 205, 1280 180 L 1280 240 L -60 240 Z" fill="#3B82F6" fill-opacity="0.22"/>
+
+    <!-- Borda azul sutil -->
+    <rect x="1" y="1" width="1198" height="218" rx="17" stroke="#3B82F6" stroke-opacity="0.3" stroke-width="1.5"/>
+
+    <!-- Textos -->
+    <g class="fade" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+      <text x="600" y="98" fill="url(#titleGrad)" font-size="44" font-weight="700" letter-spacing="-0.5">
+        Matheus Nunes de Souza
+      </text>
+      <text x="600" y="138" fill="#93C5FD" font-size="18" font-weight="500" letter-spacing="0.4">
+        Desenvolvedor Web &amp; Mobile  •  Técnico em Desenvolvimento de Sistemas (SESI-SENAI)
+      </text>
+    </g>
+  </g>
+</svg>
