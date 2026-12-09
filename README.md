@@ -1,6 +1,6 @@
 <!-- Banner Animado de Topo -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:1D4ED8,100:38BDF8&height=180&section=header&text=Matheus%20Nunes%20de%20Souza&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web%20%26%20Mobile%20%E2%80%A2%20SESI-SENAI&descAlignY=60&descSize=16" alt="Banner Matheus Nunes de Souza" />
+  <img width="100%" src="https://raw.githubusercontent.com/matheusnsouza-dev/matheusnsouza-dev/main/banner.svg" alt="Banner Matheus Nunes de Souza" />
 </div>
 
 <!-- Texto Animado Digitando -->
